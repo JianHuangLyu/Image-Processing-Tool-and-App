@@ -1,0 +1,6 @@
+# Python 虛擬環境
+.venv/
+
+# 可自動重建的快取與 PyInstaller 中間檔
+__pycache__/
+build/
