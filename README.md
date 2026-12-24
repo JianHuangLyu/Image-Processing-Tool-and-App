@@ -26,8 +26,8 @@ Download [the `.exe` file in `dist/`](dist/) and run it. Python is not required.
 Developed with Python 3.11 on Windows. Tkinter is also required; the standard Windows installer for Python includes it.
 
 ```bat
-git clone https://github.com/JianHuangLyu/Image-Processing-Tool-and-Appl.git
-cd Image-Processing-Tool-and-Appl
+git clone https://github.com/JianHuangLyu/Image-Processing-Tool-and-App.git
+cd Image-Processing-Tool-and-App
 python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
