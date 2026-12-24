@@ -4,6 +4,14 @@ A desktop tool for adjusting images in HSV color space and trying out classic im
 
 It works as a small image editor and as a teaching aid: each step can be switched on separately, compared before and after, and inspected pixel by pixel. The interface is available in English and Traditional Chinese.
 
+![Main window after Auto improve: the original image, the output with the background removed, a before/after view, the H, S and V channels, and the CLAHE comparison](docs/images/auto-improve.png)
+
+*One click on Auto improve brightens the image, raises its contrast, reduces noise and removes the background. The before/after dividers can be dragged.*
+
+![Analysis panels: mask overlay, RGB histograms, hue shown in color, and a grayscale conversion, with pixel values in the status bar](docs/images/analysis-panels.png)
+
+*Optional panels show the mask overlay, histograms and grayscale conversion. The status bar shows the values of the pixel under the cursor.*
+
 ## Features
 
 - **HSV adjustment**: hue shift, saturation gain and offset, value gain, offset and gamma.
@@ -125,3 +133,4 @@ Create `.venv` and install the requirements as shown above, then run `build_exe.
 | `build.spec`, `build_exe.bat` | PyInstaller settings and build script |
 | `requirements.txt` | Python dependencies: NumPy, OpenCV and Pillow |
 | `dist/` | Prebuilt Windows executable |
+| `docs/images/` | Screenshots used in this README |
